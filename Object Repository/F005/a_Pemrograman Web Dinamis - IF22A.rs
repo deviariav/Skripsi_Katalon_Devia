@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_Pemrograman Web Dinamis - IF22A</name>
+   <tag></tag>
+   <elementGuidId>7d2b2138-9e58-47b6-ab2b-4d9b81505268</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//section[@id='inst14']/div/div/ul/li/div/a</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>a[title=&quot;42541_IF52110036748987342&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>9ae424bb-c00e-4e2b-8d02-9d386e314e7e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>title</name>
+      <type>Main</type>
+      <value>42541_IF52110036748987342</value>
+      <webElementGuid>1237f36d-f34f-4913-92fd-4d27a461ef72</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>https://elearning.uai.ac.id/course/view.php?id=23180</value>
+      <webElementGuid>67dd85a3-a0a0-4ede-8102-1d2a3a448e35</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Pemrograman Web Dinamis - IF22A</value>
+      <webElementGuid>d3877cd5-b097-4507-b48c-4f47b501e1ac</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;inst14&quot;)/div[@class=&quot;card-body p-3&quot;]/div[@class=&quot;card-text content mt-3&quot;]/ul[@class=&quot;unlist&quot;]/li[@class=&quot;r0&quot;]/div[@class=&quot;column c1&quot;]/a[1]</value>
+      <webElementGuid>4ebb9a12-f526-4063-b5b2-fd631285a192</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//section[@id='inst14']/div/div/ul/li/div/a</value>
+      <webElementGuid>ab6692f2-fdd1-4958-b391-6a493ca7f9a8</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:link</name>
+      <type>Main</type>
+      <value>(//a[contains(text(),'Pemrograman Web Dinamis - IF22A')])[3]</value>
+      <webElementGuid>bdf93ad8-980f-452a-837a-7ae0fbcafab8</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='My courses'])[2]/following::a[1]</value>
+      <webElementGuid>f18dc855-9db9-4bb6-a268-3656b7199506</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Skip My courses'])[1]/following::a[1]</value>
+      <webElementGuid>e03d9a63-0b68-4c8f-9bc2-d397156e0306</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Tugas Akhir - IF21A'])[4]/preceding::a[1]</value>
+      <webElementGuid>a9053be2-428d-4755-be95-3b9eed8ee6fa</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Web Semantik - IF22A'])[4]/preceding::a[2]</value>
+      <webElementGuid>f27f28b3-cd98-4530-9ecc-ac01b89075dd</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:href</name>
+      <type>Main</type>
+      <value>(//a[contains(@href, 'https://elearning.uai.ac.id/course/view.php?id=23180')])[4]</value>
+      <webElementGuid>54b53ce2-0f0d-40a9-a1af-b4bc6a4fa778</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[3]/aside/section/div/div/ul/li/div/a</value>
+      <webElementGuid>bd1b39b4-f730-489d-b34e-025d8a4460a2</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@title = '42541_IF52110036748987342' and @href = 'https://elearning.uai.ac.id/course/view.php?id=23180' and (text() = 'Pemrograman Web Dinamis - IF22A' or . = 'Pemrograman Web Dinamis - IF22A')]</value>
+      <webElementGuid>5e1cbea0-153e-4671-96bf-3e508246aa3b</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_Test Tugas Upload File PDF Assignment</name>
+   <tag></tag>
+   <elementGuidId>735b2ef5-b17c-4a3a-b219-3e74fee10130</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#module-651802 > div > div.mod-indent-outer > div:nth-of-type(2) > div.activityinstance > a > span.instancename</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//li[@id='module-651802']/div/div/div[2]/div/a/span</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>f089d0f7-8eb5-4603-83cb-074a31ba3ee1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>instancename</value>
+      <webElementGuid>25d48462-d95f-45aa-8beb-acc9883254be</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Test Tugas Upload File PDF Assignment</value>
+      <webElementGuid>f0b6e84e-da1b-41f7-b9d4-0187068f85d9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;module-651802&quot;)/div[1]/div[@class=&quot;mod-indent-outer&quot;]/div[2]/div[@class=&quot;activityinstance&quot;]/a[1]/span[@class=&quot;instancename&quot;]</value>
+      <webElementGuid>b7d2ceb3-4bf9-48b5-a669-b19e468ea7ee</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//li[@id='module-651802']/div/div/div[2]/div/a/span</value>
+      <webElementGuid>a4ffb7d1-2673-4bb9-a169-afb22d6123ce</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Assignment'])[1]/following::span[2]</value>
+      <webElementGuid>67f73325-ff05-4309-9915-8e15a4915770</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Test Tugas Upload File PDF']/parent::*</value>
+      <webElementGuid>7b8ac0e8-1779-4085-bf47-00303445fc2b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//li[3]/div/div/div[2]/div/a/span</value>
+      <webElementGuid>b4cf4b0e-77ba-4e15-aaff-832a0c131bf7</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = 'Test Tugas Upload File PDF Assignment' or . = 'Test Tugas Upload File PDF Assignment')]</value>
+      <webElementGuid>ce7747b4-96d8-498f-8b62-b4a200fcbe4d</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

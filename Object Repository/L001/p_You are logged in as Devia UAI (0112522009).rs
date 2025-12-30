@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>p_You are logged in as Devia UAI (0112522009)</name>
+   <tag></tag>
+   <elementGuidId>f1880a20-6225-4c56-95cc-b01b60bf5955</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='header-login']/div/div/div/div/div/div[2]/div/p</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>p.loggedinas</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>p</value>
+      <webElementGuid>8c2df685-1b0d-4ba8-8f9d-a5b0a18bb0d2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>loggedinas</value>
+      <webElementGuid>9fec0329-a54d-4436-9970-8477505b61ff</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>You are logged in as Devia UAI (0112522009)</value>
+      <webElementGuid>f551ad56-ff95-4a24-9db6-46a1753e3543</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;header-login&quot;)/div[@class=&quot;modal-dialog&quot;]/div[@class=&quot;modal-content&quot;]/div[@class=&quot;theme-modal-container&quot;]/div[@class=&quot;theme-loginform&quot;]/div[@class=&quot;row&quot;]/div[@class=&quot;col-md-5 col-loginuserdetails&quot;]/div[@class=&quot;col-inner&quot;]/p[@class=&quot;loggedinas&quot;]</value>
+      <webElementGuid>e272cb29-b27f-4b5b-8c46-62419c0d60ca</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='header-login']/div/div/div/div/div/div[2]/div/p</value>
+      <webElementGuid>4ac16e0f-68a6-4982-b160-5ae87a3dbb5f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Devia UAI'])[2]/following::p[1]</value>
+      <webElementGuid>e6cdb3b5-bfcf-4ba5-9533-c9ddd16611c6</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Log out'])[1]/following::p[1]</value>
+      <webElementGuid>cabae8d4-e5e7-4036-9c52-b29d0a3e89cc</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Profile'])[2]/preceding::p[1]</value>
+      <webElementGuid>0cf8eb83-208c-4dff-9955-70b0c26bc765</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='You are logged in as']/parent::*</value>
+      <webElementGuid>95fb553d-d2e3-42d0-bd5c-b6daa0068613</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[5]/div/div/div/div/div/div[2]/div/p</value>
+      <webElementGuid>b88c7ae6-00e7-428e-8903-8adb4418745f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//p[(text() = 'You are logged in as Devia UAI (0112522009)' or . = 'You are logged in as Devia UAI (0112522009)')]</value>
+      <webElementGuid>67fc41c0-a714-45da-867f-6799ff2c7682</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_Test Tugas Online Text Assignment</name>
+   <tag></tag>
+   <elementGuidId>19714109-3476-4d16-b8ee-ce38dedf5e92</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#module-651799 > div > div.mod-indent-outer > div:nth-of-type(2) > div.activityinstance > a > span.instancename</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//li[@id='module-651799']/div/div/div[2]/div/a/span</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>464b8ddc-8932-4080-8edf-98cab2b207ac</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>instancename</value>
+      <webElementGuid>3079cf19-7e57-4c7a-b939-6fac868e7600</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Test Tugas Online Text Assignment</value>
+      <webElementGuid>22ad060e-12c7-4521-8882-57c96435c3c9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;module-651799&quot;)/div[1]/div[@class=&quot;mod-indent-outer&quot;]/div[2]/div[@class=&quot;activityinstance&quot;]/a[1]/span[@class=&quot;instancename&quot;]</value>
+      <webElementGuid>9722b748-6004-4fcd-8f1f-dbb6cbd30c1a</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//li[@id='module-651799']/div/div/div[2]/div/a/span</value>
+      <webElementGuid>22906cf7-e804-418e-8090-48ce2029cefa</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='deviariavi@gmail.com'])[1]/following::span[1]</value>
+      <webElementGuid>10ae16b2-24e0-45fb-8f90-a19d0066d70d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Email address'])[1]/following::span[1]</value>
+      <webElementGuid>53982f42-4838-49b6-99c9-2a8a45665b80</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Test Tugas Online Text']/parent::*</value>
+      <webElementGuid>a299f999-3db8-4471-9657-08c0380f01de</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//li[2]/div/div/div[2]/div/a/span</value>
+      <webElementGuid>64477ed0-bce3-4659-b61e-1f178832d022</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = 'Test Tugas Online Text Assignment' or . = 'Test Tugas Online Text Assignment')]</value>
+      <webElementGuid>0952373a-7dd5-4d7d-ab8b-f096ccc5d6ca</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

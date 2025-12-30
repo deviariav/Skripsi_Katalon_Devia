@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_Test Devia</name>
+   <tag></tag>
+   <elementGuidId>193a58b9-e5e7-4ec7-98a3-de65e5fddcad</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//a[contains(text(), 'Test Devia')]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#yui_3_17_2_1_1767122997465_498</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>8ca15be5-31e5-4acd-9993-dd1aa71caa4d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>p-3 p-l-0 w-100 h-100 d-block</value>
+      <webElementGuid>c8142fa4-8423-4915-ab63-0d7323fa8657</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>https://elearning.uai.ac.id/mod/forum/discuss.php?d=132925</value>
+      <webElementGuid>cd1155e8-2ff5-4b71-988c-69676d5f2ed6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>yui_3_17_2_1_1767122997465_498</value>
+      <webElementGuid>7cc26344-dac7-4bd2-8ad6-1e5e77bb047b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Test Devia</value>
+      <webElementGuid>1fdc510b-d242-4c62-ae20-fcc2719affe3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;yui_3_17_2_1_1767122997465_498&quot;)</value>
+      <webElementGuid>43e9a127-8c56-47cc-87e6-090b7d826f44</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//a[@id='yui_3_17_2_1_1767122997465_498']</value>
+      <webElementGuid>2f74151a-876d-4cc1-bc76-90b8f88c76a6</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//td[@id='yui_3_17_2_1_1767122997465_499']/a</value>
+      <webElementGuid>36265bca-04b8-46e4-bfe4-67917ff004f4</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:link</name>
+      <type>Main</type>
+      <value>//a[contains(text(),'Test Devia')]</value>
+      <webElementGuid>0bae00f4-425c-4d4a-844e-cab129751a1a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Lock this discussion'])[9]/following::a[2]</value>
+      <webElementGuid>72cbd97d-1502-46a1-b8b9-7afbc002bdf5</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Pin this discussion'])[9]/following::a[3]</value>
+      <webElementGuid>44293119-fc17-4ea3-bf02-da9271e5d37f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Dody Haryadi'])[1]/preceding::a[1]</value>
+      <webElementGuid>96ec6d46-4741-450e-9882-e81c700adc29</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Devia UAI'])[20]/preceding::a[3]</value>
+      <webElementGuid>e1e0bcd6-3710-4fb0-8a8f-70353c369c12</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Test Devia']/parent::*</value>
+      <webElementGuid>f52adb36-1b88-4c61-afe9-a830e4e5b0bc</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:href</name>
+      <type>Main</type>
+      <value>//a[contains(@href, 'https://elearning.uai.ac.id/mod/forum/discuss.php?d=132925')]</value>
+      <webElementGuid>c05b5cab-4de6-4412-8e25-d49c6eb1d0e2</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//tr[10]/td[2]/a</value>
+      <webElementGuid>73c44a63-be41-4aaa-8a9f-af6d2d531b1e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = 'https://elearning.uai.ac.id/mod/forum/discuss.php?d=132925' and @id = 'yui_3_17_2_1_1767122997465_498' and (text() = 'Test Devia' or . = 'Test Devia')]</value>
+      <webElementGuid>01ed1bf6-063a-4054-a664-93be1d3aa196</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

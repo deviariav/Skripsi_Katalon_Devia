@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_Instalasi Nodejs dan npm Windows File</name>
+   <tag></tag>
+   <elementGuidId>3e27df05-00c0-4906-a55b-52f4dc05f196</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//li[@id='module-625340']/div/div/div[2]/div/a/span</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#module-625340 > div > div.mod-indent-outer > div:nth-of-type(2) > div.activityinstance > a > span.instancename</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>24fad63e-6b62-4643-a161-6132b2202ae1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>instancename</value>
+      <webElementGuid>0194f963-9ba8-48d4-9b75-0b50ead13fb1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Instalasi Nodejs dan npm Windows File</value>
+      <webElementGuid>5ab365cb-80e0-4b0b-b867-b4434f8a7158</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;module-625340&quot;)/div[1]/div[@class=&quot;mod-indent-outer&quot;]/div[2]/div[@class=&quot;activityinstance&quot;]/a[1]/span[@class=&quot;instancename&quot;]</value>
+      <webElementGuid>3c4280e6-006f-4675-8dad-95f69bc18dbb</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//li[@id='module-625340']/div/div/div[2]/div/a/span</value>
+      <webElementGuid>e28d2c0a-1aaf-448a-b981-64a354878399</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Pembahasan mengenai FrontEnd menggunakan React.js dan BackEnd menggunakan Go'])[1]/following::span[2]</value>
+      <webElementGuid>155d4404-eb70-4378-8277-16803ff0d31e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Setup dan Konsep Dasar'])[2]/following::span[2]</value>
+      <webElementGuid>bd5bba20-b9fd-4c2c-b103-5493a2ad3c92</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Instalasi Nodejs dan npm Windows']/parent::*</value>
+      <webElementGuid>ba011289-3f6a-4365-932e-9a2f681fa11c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//li[3]/div[3]/ul/li[2]/div/div/div[2]/div/a/span</value>
+      <webElementGuid>9ff0d333-a426-48fc-a156-184b86a7dd02</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = 'Instalasi Nodejs dan npm Windows File' or . = 'Instalasi Nodejs dan npm Windows File')]</value>
+      <webElementGuid>1d9489a3-67c0-44c3-b941-9adaa35b4e4c</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

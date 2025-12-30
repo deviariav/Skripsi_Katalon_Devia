@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div____picture______name___ - ___time_______04342b</name>
+   <tag></tag>
+   <elementGuidId>35f832e5-2175-4791-ace2-735d71a826ab</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>div.box.py-3.boxaligncenter.plugincontentsummary.summary_assignsubmission_comments_1807213</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='page-content']/div[3]/div[2]/div/div/table/tbody/tr[7]/td[2]/div</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>4502e5c0-0d5a-4fa6-bbc7-aa782ed7857c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>box py-3 boxaligncenter plugincontentsummary summary_assignsubmission_comments_1807213</value>
+      <webElementGuid>45450ef3-3ecf-442c-aa2d-3c8615e16c05</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>___picture______name___ - ___time______content___Show commentsComments (0)Save comment | Cancel</value>
+      <webElementGuid>abd22cae-9bf3-400c-9262-f46f45ff5a0b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;page-content&quot;)/div[3]/div[@class=&quot;submissionstatustable&quot;]/div[@class=&quot;box py-3 boxaligncenter submissionsummarytable&quot;]/div[@class=&quot;theme-table-wrap&quot;]/table[@class=&quot;generaltable table table-striped&quot;]/tbody[1]/tr[@class=&quot;lastrow&quot;]/td[@class=&quot;cell c1 lastcol&quot;]/div[@class=&quot;box py-3 boxaligncenter plugincontentsummary summary_assignsubmission_comments_1807213&quot;]</value>
+      <webElementGuid>94ae3a0b-1534-4eea-b7f2-18220aadf649</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='page-content']/div[3]/div[2]/div/div/table/tbody/tr[7]/td[2]/div</value>
+      <webElementGuid>d0d99c22-f5c1-453e-a73f-236d18b5c5d2</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Submission comments'])[1]/following::div[1]</value>
+      <webElementGuid>cd3ea721-ec11-4034-b797-caf4e71e6169</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Wednesday, 31 December 2025, 1:14 AM'])[1]/following::div[1]</value>
+      <webElementGuid>daf2c215-3ec1-4180-9883-a5a2389f53fe</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//td[2]/div</value>
+      <webElementGuid>a5ea6cd0-8589-4035-87dc-4628b8a7120d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = '___picture______name___ - ___time______content___Show commentsComments (0)Save comment | Cancel' or . = '___picture______name___ - ___time______content___Show commentsComments (0)Save comment | Cancel')]</value>
+      <webElementGuid>66e037c6-fe46-468f-886d-4154fc9f06a3</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

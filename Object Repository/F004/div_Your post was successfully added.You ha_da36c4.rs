@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_Your post was successfully added.You ha_da36c4</name>
+   <tag></tag>
+   <elementGuidId>bc192d42-5f2f-4e0c-9fd8-e34cea46235d</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#yui_3_17_2_1_1767121078386_491</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='yui_3_17_2_1_1767121078386_491']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>c0648527-b3be-455e-9269-9f7e1a8bb61f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>alert alert-success alert-block fade in </value>
+      <webElementGuid>3827789a-f8e4-4b91-bae3-d844f0b2ea8d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>role</name>
+      <type>Main</type>
+      <value>alert</value>
+      <webElementGuid>170f5bc3-3cf7-44bf-b2e2-0256d72d4f0b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-aria-autofocus</name>
+      <type>Main</type>
+      <value>true</value>
+      <webElementGuid>364aac36-f2c4-4f4e-8b02-85a90675e755</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tabindex</name>
+      <type>Main</type>
+      <value>0</value>
+      <webElementGuid>d4426c0d-effb-4488-ad37-8fcde6421ef7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>yui_3_17_2_1_1767121078386_491</value>
+      <webElementGuid>1fa8ef9f-8a0c-40a6-b7be-11eb6f2b5d6e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+    ×
+    Your post was successfully added.You have 30 mins to edit it if you want to make any changes.
+</value>
+      <webElementGuid>43b54f7e-05cf-410e-8903-942e59746e48</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;yui_3_17_2_1_1767121078386_491&quot;)</value>
+      <webElementGuid>e196fdc0-fa98-4708-b06e-10834e62b691</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//div[@id='yui_3_17_2_1_1767121078386_491']</value>
+      <webElementGuid>11df8faf-dbe8-4f15-86f7-7defacf000e7</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//span[@id='user-notifications']/div</value>
+      <webElementGuid>11b7a943-b870-408f-a88a-b96b7879639f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Course dashboard'])[1]/following::div[2]</value>
+      <webElementGuid>e2385334-a3c5-400f-9346-adef9e32abb3</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='All courses'])[1]/following::div[8]</value>
+      <webElementGuid>4b38e4a0-025a-4caf-b4c3-2951ffd36f43</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Forum'])[3]/preceding::div[1]</value>
+      <webElementGuid>8c08c50a-cf0d-479a-98db-0bb4ff021145</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//span/div</value>
+      <webElementGuid>9f84097e-d027-496e-954c-187dc318be5b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[@id = 'yui_3_17_2_1_1767121078386_491' and (text() = '
+    ×
+    Your post was successfully added.You have 30 mins to edit it if you want to make any changes.
+' or . = '
+    ×
+    Your post was successfully added.You have 30 mins to edit it if you want to make any changes.
+')]</value>
+      <webElementGuid>c9b0c084-82a3-457a-9a5d-23c4e507f643</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

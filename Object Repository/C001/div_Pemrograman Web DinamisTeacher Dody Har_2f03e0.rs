@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_Pemrograman Web DinamisTeacher Dody Har_2f03e0</name>
+   <tag></tag>
+   <elementGuidId>1b67612c-b19c-4f39-b3bb-0691febf1de5</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='page-content']/div/div/div/div/div</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>div.content-inner.fileandcontent</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>3ab32526-efa6-4629-a481-3ed50e430815</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>content-inner fileandcontent</value>
+      <webElementGuid>6b4bee2b-f081-415d-9a63-4cf7f61e9b4b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Pemrograman Web DinamisTeacher: Dody HaryadiEnrolled students: 21Category: Teknik InformatikaEnter this course</value>
+      <webElementGuid>efe59ed6-f76b-42f9-b15f-e0ec2824b7ac</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;page-content&quot;)/div[1]/div[@class=&quot;courses course-search-result course-search-result-search&quot;]/div[@class=&quot;coursebox clearfix odd first summarynop nosummary noinfobox notmycourse&quot;]/div[@class=&quot;content&quot;]/div[@class=&quot;content-inner fileandcontent&quot;]</value>
+      <webElementGuid>970efc61-6561-4584-833c-ee55dd12c0f7</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='page-content']/div/div/div/div/div</value>
+      <webElementGuid>7c496d21-76b6-4301-af15-3f90436b6576</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Search results: 7'])[1]/following::div[4]</value>
+      <webElementGuid>12e0780d-1b3c-45f4-93c8-f660020d20d0</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='All courses'])[1]/following::div[10]</value>
+      <webElementGuid>f8a45dd8-ef2e-43f0-ab93-6148eb46f25f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div[3]/div/div/div/div/div/div/div/div/div</value>
+      <webElementGuid>68e7d02f-b718-4a5c-a1bd-3d2bc1a95929</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = 'Pemrograman Web DinamisTeacher: Dody HaryadiEnrolled students: 21Category: Teknik InformatikaEnter this course' or . = 'Pemrograman Web DinamisTeacher: Dody HaryadiEnrolled students: 21Category: Teknik InformatikaEnter this course')]</value>
+      <webElementGuid>a80fa348-33c1-4498-998b-e4e7c0003296</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

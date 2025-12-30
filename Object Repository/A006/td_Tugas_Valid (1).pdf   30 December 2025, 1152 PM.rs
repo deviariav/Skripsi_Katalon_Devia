@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>td_Tugas_Valid (1).pdf   30 December 2025, 1152 PM</name>
+   <tag></tag>
+   <elementGuidId>5f79c2e0-e789-4e37-b9c2-540912bedd1e</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#ygtvcontentel1</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//td[@id='ygtvcontentel1']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>td</value>
+      <webElementGuid>1300b923-8dc5-493d-9ab3-aaa10f1858d0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>ygtvcontentel1</value>
+      <webElementGuid>b3bd611b-39da-4bb3-bb4f-75b65dd23f08</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>ygtvcell ygtvhtml ygtvcontent</value>
+      <webElementGuid>42695dcb-f3f5-42e8-8f1b-3668de25665d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value> Tugas_Valid (1).pdf   30 December 2025, 11:52 PM</value>
+      <webElementGuid>9e0422b0-2417-49a7-8023-99fc5fd4a9e6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;ygtvcontentel1&quot;)</value>
+      <webElementGuid>51fc3985-e2d5-4e02-a6ff-99fd722eeb2b</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//td[@id='ygtvcontentel1']</value>
+      <webElementGuid>28894206-1811-4451-8160-3b03869eb035</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//table[@id='ygtvtableel1']/tbody/tr/td[2]</value>
+      <webElementGuid>e16dc05c-be21-4841-ade3-9e7316c49414</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='File submissions'])[1]/following::td[3]</value>
+      <webElementGuid>4e2ec61d-e77c-4c19-afc7-08d37bbb0da0</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Tuesday, 30 December 2025, 11:52 PM'])[1]/following::td[4]</value>
+      <webElementGuid>fefaa031-0036-443c-8683-29752428932f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Submission comments'])[1]/preceding::td[1]</value>
+      <webElementGuid>aa7974ce-8209-448b-b089-b25174fd09eb</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//td[2]/div/div/div/div/div/table/tbody/tr/td[2]</value>
+      <webElementGuid>f80f65ee-67a3-4e01-8282-60e3941c03c3</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//td[@id = 'ygtvcontentel1' and (text() = ' Tugas_Valid (1).pdf   30 December 2025, 11:52 PM' or . = ' Tugas_Valid (1).pdf   30 December 2025, 11:52 PM')]</value>
+      <webElementGuid>26db2158-1b1b-4cec-bd97-318224ccfc64</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_You can drag and drop files here to add_ebeecb</name>
+   <tag></tag>
+   <elementGuidId>7725e6c8-28ee-437f-b7a7-6d1fc523ccd7</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[contains(@class, 'dndupload-arrow')]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>div.dndupload-arrow</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>26a63b23-4b29-4a78-ba4d-1f6a5cf1c729</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>dndupload-arrow</value>
+      <webElementGuid>49028f53-7188-4b6b-9c58-d9ade895f2ec</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;yui_3_17_2_1_1767085704112_68&quot;)/div[@class=&quot;fm-content-wrapper&quot;]/div[@class=&quot;fm-empty-container&quot;]/div[@class=&quot;dndupload-message&quot;]/div[@class=&quot;dndupload-arrow&quot;]</value>
+      <webElementGuid>ebb6ce3a-b60a-46be-8ff7-2b9e9778fdfa</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='yui_3_17_2_1_1767085704112_68']/div/div[2]/div/div</value>
+      <webElementGuid>3e98723f-98b9-4185-a574-d93830924088</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div/div[4]/div/div[2]/div/div</value>
+      <webElementGuid>cc81e421-366a-4745-ac5a-7e71c999576d</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
